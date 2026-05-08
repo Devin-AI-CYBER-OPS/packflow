@@ -75,7 +75,7 @@ black = {version = "^25.1.0", extras = ["jupyter"]}
 pytest = "^8.4.1"
 pytest-cov = "^6.2.1"
 pandas = "^2.3.0"
-torch = "^2.7.1"
+torch = "^2.8.0"
 tensorflow = "^2.19.0"
 pillow = "^11.3.0"
 
