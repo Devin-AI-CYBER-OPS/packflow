@@ -77,7 +77,7 @@ pytest-cov = "^6.2.1"
 pandas = "^2.3.0"
 torch = "^2.7.1"
 tensorflow = "^2.19.0"
-pillow = "^11.3.0"
+pillow = "^12.2.0"
 
 
 [tool.poetry.scripts]
