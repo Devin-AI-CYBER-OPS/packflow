@@ -37,8 +37,8 @@ EXPORT_EXCLUDE_PATTERNS = {
     "*.egg-info",
 }
 
-FILE_PERMISSIONS = 0o644
-DIR_PERMISSIONS = 0o755
+FILE_PERMISSIONS = 0o640
+DIR_PERMISSIONS = 0o750
 
 
 def _copy_with_perms(src: str, dst: str, **kwargs) -> str:
