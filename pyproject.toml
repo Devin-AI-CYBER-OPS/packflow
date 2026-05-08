@@ -71,7 +71,7 @@ python = '>=3.10,<4.0'
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "^4.2.0"
-black = {version = "^25.1.0", extras = ["jupyter"]}
+black = {version = "^26.3.1", extras = ["jupyter"]}
 pytest = "^8.4.1"
 pytest-cov = "^6.2.1"
 pandas = "^2.3.0"
